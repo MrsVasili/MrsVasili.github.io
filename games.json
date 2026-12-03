@@ -15,5 +15,22 @@
       "apple": "https://apps.apple.com/us/app/katana-kitchen/id6830551528",
       "rustore": "https://www.rustore.ru/catalog/app/com.paraigr.katanakitchen"
     }
+  },
+  {
+    "id": "com.paraigr.bunblade",
+    "name": {
+      "ru": "Булкомеч",
+      "en": "Bun Blade"
+    },
+    "icon": "games/bun-blade.png",
+    "description": {
+      "ru": "Лови падающие булки на меч, держи равновесие и расти его до небес!",
+      "en": "Catch falling buns on your sword, keep it balanced and grow it sky-high!"
+    },
+    "stores": {
+      "google": "https://play.google.com/store/apps/details?hl=ru&gl=ru&id=com.paraigr.bunblade",
+      "apple": "https://apps.apple.com/ru/app/%D0%B1%D1%83%D0%BB%D0%BA%D0%BE%D0%BC%D0%B5%D1%87/id6832596559",
+      "rustore": "https://www.rustore.ru/catalog/app/com.paraigr.bunblade"
+    }
   }
 ]
