@@ -4,9 +4,9 @@
 // out; "hidden": true in games.json keeps a game off the page. Parameters may also come after # (claude.ai previews drop the query).
 (function () {
   var STORES = {
-    google: { title: 'Google Play', url: function (id) { return 'https://play.google.com/store/apps/details?id=' + encodeURIComponent(id); } },
-    apple: { title: 'App Store', url: function (id) { return 'https://apps.apple.com/app/id' + encodeURIComponent(id); } },
-    rustore: { title: 'RuStore', url: function (id) { return 'https://www.rustore.ru/catalog/app/' + encodeURIComponent(id); } }
+    google: { title: 'Google Play', analyticsId: 'googleplay', url: function (id) { return 'https://play.google.com/store/apps/details?id=' + encodeURIComponent(id); } },
+    apple: { title: 'App Store', analyticsId: 'appstore', url: function (id) { return 'https://apps.apple.com/app/id' + encodeURIComponent(id); } },
+    rustore: { title: 'RuStore', analyticsId: 'rustore', url: function (id) { return 'https://www.rustore.ru/catalog/app/' + encodeURIComponent(id); } }
   };
   var ORDER = ['google', 'apple', 'rustore'];
 
@@ -63,6 +63,14 @@
         var destination = g.stores[key];
         a.href = /^https:\/\//.test(destination) ? destination : STORES[key].url(destination);
         a.rel = 'noopener';
+        if (g.analyticsId && STORES[key].analyticsId) {
+          a.dataset.analyticsEvent = 'store_click';
+          a.dataset.gameId = g.analyticsId;
+          a.dataset.storeId = STORES[key].analyticsId;
+          a.dataset.gameNameRu = g.name.ru;
+          a.dataset.gameNameEn = g.name.en;
+          a.dataset.placement = 'game_card';
+        }
         var img = el('img');
         img.src = g.icon; img.alt = ''; img.width = 64; img.height = 64; img.loading = 'lazy';
         a.appendChild(img);
@@ -99,7 +107,7 @@
   document.addEventListener('DOMContentLoaded', function () {
     var root = document.getElementById('games');
     if (!root) return;
-    fetch('games.json?v=3', { cache: 'no-cache' })
+    fetch('games.json?v=4', { cache: 'no-cache' })
       .then(function (r) { return r.json(); })
       .then(function (games) { render(root, games, params()); })
       .catch(function () { root.appendChild(both('p', 'empty muted', 'Не удалось загрузить список игр.', 'Could not load the games list.')); });

@@ -1,0 +1,11 @@
+Название цели,Идентификатор,Тип цели,Что измеряет
+Все переходы в магазины,store_click,Целевое событие,Клик по любой карточке магазина
+Переходы в Google Play,store_click_googleplay,Целевое событие,Переходы в Google Play по всем играм
+Переходы в App Store,store_click_appstore,Целевое событие,Переходы в App Store по всем играм
+Переходы в RuStore,store_click_rustore,Целевое событие,Переходы в RuStore по всем играм
+Katana Kitchen — Google Play,store_click_katana_kitchen_googleplay,Целевое событие,Переходы к Katana Kitchen в Google Play
+Katana Kitchen — App Store,store_click_katana_kitchen_appstore,Целевое событие,Переходы к Katana Kitchen в App Store
+Katana Kitchen — RuStore,store_click_katana_kitchen_rustore,Целевое событие,Переходы к Katana Kitchen в RuStore
+Булкомеч — Google Play,store_click_bun_blade_googleplay,Целевое событие,Переходы к Булкомечу в Google Play
+Булкомеч — App Store,store_click_bun_blade_appstore,Целевое событие,Переходы к Булкомечу в App Store
+Булкомеч — RuStore,store_click_bun_blade_rustore,Целевое событие,Переходы к Булкомечу в RuStore

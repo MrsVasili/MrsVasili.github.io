@@ -1,6 +1,7 @@
 [
   {
     "id": "com.paraigr.katanakitchen",
+    "analyticsId": "katana_kitchen",
     "name": {
       "ru": "Katana Kitchen",
       "en": "Katana Kitchen"
@@ -18,6 +19,7 @@
   },
   {
     "id": "com.paraigr.bunblade",
+    "analyticsId": "bun_blade",
     "name": {
       "ru": "Булкомеч",
       "en": "Bun Blade"
