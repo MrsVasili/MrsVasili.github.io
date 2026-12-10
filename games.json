@@ -34,5 +34,23 @@
       "apple": "https://apps.apple.com/ru/app/%D0%B1%D1%83%D0%BB%D0%BA%D0%BE%D0%BC%D0%B5%D1%87/id6832596559",
       "rustore": "https://www.rustore.ru/catalog/app/com.paraigr.bunblade"
     }
+  },
+  {
+    "id": "com.paraigr.treasuremind",
+    "analyticsId": "treasure_mind",
+    "name": {
+      "ru": "Treasure Mind",
+      "en": "Treasure Mind"
+    },
+    "icon": "games/treasure-mind.png",
+    "description": {
+      "ru": "Исследуйте 2 000 островов, решайте 40 видов головоломок и ищите пиратские сокровища.",
+      "en": "Explore 2,000 islands, solve 40 types of puzzles, and hunt for pirate treasure."
+    },
+    "stores": {
+      "google": "https://play.google.com/store/apps/details?id=com.paraigr.treasuremind",
+      "apple": "https://apps.apple.com/app/id6831316926",
+      "rustore": "https://www.rustore.ru/catalog/app/com.paraigr.treasuremind"
+    }
   }
 ]
