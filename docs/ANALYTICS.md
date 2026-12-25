@@ -27,6 +27,8 @@
 | Katana Kitchen | `katana_kitchen` | `com.paraigr.katanakitchen` | Google Play, App Store, RuStore |
 | Булкомеч / Bun Blade | `bun_blade` | `com.paraigr.bunblade` | Google Play, App Store, RuStore |
 | Treasure Mind | `treasure_mind` | `com.paraigr.treasuremind` | Google Play, App Store, RuStore |
+| Pic Fusion | `pic_fusion` | `com.paraigr.picfusion` | Google Play, App Store |
+| Punderia | `punderia` | `com.paraigr.punderia` | Google Play |
 
 | Магазин | Ключ каталога | ID аналитики |
 |---|---|---|
@@ -36,7 +38,7 @@
 
 ## Цели для ручной регистрации
 
-Все 13 целей также перечислены в [CSV](metrika-goals.csv).
+Все 16 целей также перечислены в [CSV](metrika-goals.csv).
 
 | Название цели | Идентификатор | Тип цели | Что измеряет |
 |---|---|---|---|
@@ -53,6 +55,9 @@
 | Treasure Mind — Google Play | `store_click_treasure_mind_googleplay` | Целевое событие | Переходы к Treasure Mind в Google Play |
 | Treasure Mind — App Store | `store_click_treasure_mind_appstore` | Целевое событие | Переходы к Treasure Mind в App Store |
 | Treasure Mind — RuStore | `store_click_treasure_mind_rustore` | Целевое событие | Переходы к Treasure Mind в RuStore |
+| Pic Fusion — Google Play | `store_click_pic_fusion_googleplay` | Целевое событие | Переходы к Pic Fusion в Google Play |
+| Pic Fusion — App Store | `store_click_pic_fusion_appstore` | Целевое событие | Переходы к Pic Fusion в App Store |
+| Punderia — Google Play | `store_click_punderia_googleplay` | Целевое событие | Переходы к Punderia в Google Play |
 
 1. В [Яндекс Метрике](https://metrika.yandex.ru/) откройте счётчик **114859655** и проверьте домен сайта в его настройках. Проверьте, что Вебвизор, карта кликов, электронная коммерция и автоматические цели, дублирующие переходы, выключены в кабинете.
 2. Откройте **Цели → Добавить цель**, выберите **Целевое событие**, введите название из таблицы.

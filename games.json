@@ -52,5 +52,38 @@
       "apple": "https://apps.apple.com/app/id6831316926",
       "rustore": "https://www.rustore.ru/catalog/app/com.paraigr.treasuremind"
     }
+  },
+  {
+    "id": "com.paraigr.picfusion",
+    "analyticsId": "pic_fusion",
+    "name": {
+      "ru": "Pic Fusion",
+      "en": "Pic Fusion"
+    },
+    "icon": "games/pic-fusion.png",
+    "description": {
+      "ru": "Соединяйте картинки и заполняйте кроссворд. Солнце и дождь дают радугу. А что получится из кофе и молока?",
+      "en": "Connect pictures to fill in the crossword. Sun and rain make a rainbow. What do coffee and milk make?"
+    },
+    "stores": {
+      "google": "https://play.google.com/store/apps/details?id=com.paraigr.picfusion",
+      "apple": "https://apps.apple.com/app/id6844400132"
+    }
+  },
+  {
+    "id": "com.paraigr.punderia",
+    "analyticsId": "punderia",
+    "name": {
+      "ru": "Punderia",
+      "en": "Punderia"
+    },
+    "icon": "games/punderia.png",
+    "description": {
+      "ru": "Собирайте цепочки из картинок так, чтобы конец одного слова совпадал с началом следующего. Пополняйте альбом наклеек!",
+      "en": "Arrange pictures in a chain so the end of each word matches the start of the next. Collect stickers for your album!"
+    },
+    "stores": {
+      "google": "https://play.google.com/store/apps/details?id=com.paraigr.punderia"
+    }
   }
 ]

@@ -107,7 +107,7 @@
   document.addEventListener('DOMContentLoaded', function () {
     var root = document.getElementById('games');
     if (!root) return;
-    fetch('games.json?v=5', { cache: 'no-cache' })
+    fetch('games.json?v=6', { cache: 'no-cache' })
       .then(function (r) { return r.json(); })
       .then(function (games) { render(root, games, params()); })
       .catch(function () { root.appendChild(both('p', 'empty muted', 'Не удалось загрузить список игр.', 'Could not load the games list.')); });
